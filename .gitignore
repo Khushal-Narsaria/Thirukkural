@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+app.db
+static/audio/
+.venv-ai/
+out/
+.pytest_cache/
+.ruff_cache/
+.claude/
+formula.txt
