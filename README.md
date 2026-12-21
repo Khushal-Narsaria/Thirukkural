@@ -1,13 +1,18 @@
 # Kural Folio · திருக்குறள்
 
+[**Explore the couplets ↗**](https://khushal-narsaria.github.io/Thirukkural/) · [Run it](#run-it) · [Thirukkural AI: how it was measured](#thirukkural-ai-how-it-was-measured) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Search the 1,330 couplets and compare a tutor response with the verses it cites. The evaluation page includes recorded responses. The full reader runs with Flask.
+
 [![tests](https://github.com/Khushal-Narsaria/Thirukkural/actions/workflows/tests.yml/badge.svg)](https://github.com/Khushal-Narsaria/Thirukkural/actions/workflows/tests.yml)
-[![AI evaluation page](https://img.shields.io/badge/live-AI_evaluation_page-ff6a45)](https://khushal-narsaria.github.io/Thirukkural/)
 
 Kural Folio is a modern edition of the Thirukkural, Thiruvalluvar's 1,330 two-line couplets, built as a Flask web
 app. Each chapter reads like a page of a well-set book: the Tamil couplet, an English verse translation, and your
 choice of six Tamil commentaries. You can have any couplet or chapter read aloud in Tamil with the current word marked,
 keep your reading preferences in an account, and query the text with **Thirukkural AI**, which searches all couplets
 and answers questions in English, Tamil or Hindi while citing the couplets it relied on.
+
+[![Search and evaluation workspace](docs/screenshots/pages-desktop.png)](https://khushal-narsaria.github.io/Thirukkural/)
 
 ![Home page](docs/screenshots/home-desktop.png)
 
