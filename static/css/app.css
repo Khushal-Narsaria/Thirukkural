@@ -469,3 +469,10 @@ a.tile:hover { transform: none; border-color: var(--accent); }
   .kural { padding-left: 0; padding-top: 22px; }
   .kural-no { position: static; font-size: 24px; }
 }
+
+/* Reader typesetting */
+main{line-height:1.65}
+main [lang=ta]{letter-spacing:normal;line-height:1.85}
+main blockquote{border-inline-start:3px solid var(--accent);padding-inline:1.25rem;margin-inline:0}
+main :is(input,select,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){main :is(input,select,textarea){font-size:16px;max-width:100%}main p{overflow-wrap:anywhere}}
